@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo Apps</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="profile">
+      <h1>Todo List App</h1>
+      <p>Jahfal Azzuhri Subroto - Fullstack Developer</p>
+    </div>
+
+    <div class="time-box">
+      <p id="day"></p>
+      <p id="date-now"></p>
+    </div>
+  </header>
+
+  <main class="wrapper">
+    <section class="container bg-white shadow" id="add-todo">
+      <h2 class="container-header text-center">Tambah Aktivitas</h2>
+
+      <form class="form" action="#" id="form">
+        <div class="form-group">
+          <label for="title">Tulis tugas</label>
+          <textarea
+            id="title"
+            name="title"
+            rows="4"
+            placeholder="Masukkan aktivitas yang ingin dikerjakan..."
+            required>
+          </textarea>
+        </div>
+        <div class="form-group">
+          <label for="date">Deadline</label>
+          <input type="date" id="date" name="date" required>
+        </div>
+        <div class="form-group">
+          <label for="priority">Level Prioritas</label>
+          <select id="priority" name="priority">
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-submit">
+          Tambah To Do
+        </button>
+      </form>
+    </section>
+
+    <section class="container">
+      <div class="todo-header">
+        <h2 class="container-header">To Do List</h2>
+        <button class="btn-delete-all" id="delete-all">
+          Delete All
+        </button>
+      </div>
+      <div class="list-item" id="todos">
+      </div>
+    </section>
+
+    <section class="container">
+      <h2 class="container-header">Done</h2>
+      <div class="list-item" id="completed-todos"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
